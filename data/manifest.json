@@ -1,7 +1,98 @@
 {
-  "version": "9cdeb2390b",
-  "generated": "2026-12-09T03:17:44",
+  "version": "86e610d818",
+  "generated": "2026-12-11T17:27:33",
   "reels": [
+    {
+      "id": "cf01-runaway-truck-ramp",
+      "title": "CF01 (41s) — Runaway Truck Ramp: Why Semi Brakes Fade & How Snub Braking Works",
+      "series": "CDLBlitz 3D",
+      "duration": "41.3s",
+      "size_mb": 15.7,
+      "filename": "CDLBlitz_CF01_RunawayTruckRamp_1080p.mp4",
+      "video_url": "media/CDLBlitz_CF01_RunawayTruckRamp_1080p.mp4",
+      "keyword": "CDL",
+      "caption": "riding the service brake down a steep mountain grade cooks cast-iron drums past 600 degrees until the pedal does nothing.\n\nthat gravel runaway ramp climbs uphill so 80,000 pounds sinks straight to the axles in seconds. pick a low gear before the hill and stay out of neutral so engine braking holds speed.\n\non the CDL exam, use snub braking: press firmly to drop 5 mph below safe speed, let off so the drums cool, then repeat. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #airbrakes #runawaytruckramp #trucking #truckdriver #semitruck #classacdl #cdltest #cdlpractice #truckingschool #cdlblitz",
+      "dm": "here's CDLBlitz with air-brake sims and all 50-state CDL quizzes: iPhone: https://apps.apple.com/app/id6843642267 | web/Android: https://cdlblitz.com",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "cf02-steer-tire-blowout-3d",
+      "title": "CF02 (45s) — Steer Tire Blowout at 65 MPH: 4 CDL Rules That Stop a Jackknife",
+      "series": "CDLBlitz 3D",
+      "duration": "44.7s",
+      "size_mb": 12.3,
+      "filename": "CDLBlitz_CF02_SteerTireBlowout3D_1080p.mp4",
+      "video_url": "media/CDLBlitz_CF02_SteerTireBlowout3D_1080p.mp4",
+      "keyword": "CDL",
+      "caption": "at 65 mph a semi covers 95 feet every second. slamming the brake after a front steer blowout throws 80,000 pounds onto a flat axle and whips the trailer sideways.\n\ngrip the wheel hard with both hands and keep your foot off the brake. tap the gas briefly to steady the tractor, let the blown tire drag slow you down, then glide onto the shoulder and set triangles at 10, 100, and 200 feet. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #steertireblowout #cdlroadtest #trucking #truckdriver #semitruck #classacdl #truckerlife #cdlexam #cdlprep #cdlblitz",
+      "dm": "sending the CDLBlitz app link over so you can practice road-test hazards, simulators, and Class A quizzes.\n\niOS: https://apps.apple.com/app/id6843642267\nweb/Android: https://cdlblitz.com",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "cf03-right-turn-trap-3d",
+      "title": "CF03 (43s) — The Right-Turn Trap: Off-Tracking & CDL Button-Hook Turn",
+      "series": "CDLBlitz 3D",
+      "duration": "43.2s",
+      "size_mb": 13.8,
+      "filename": "CDLBlitz_CF03_RightTurnTrap3D_1080p.mp4",
+      "video_url": "media/CDLBlitz_CF03_RightTurnTrap3D_1080p.mp4",
+      "keyword": "CDL",
+      "caption": "a 53-foot trailer pivots from the fifth wheel and tracks over 10 feet inside your tractor tires. swinging left before a right turn opens a curb gap cars dart into while your right mirror only sees trailer wall. keep the rear close to the right curb, pull deep straight into the intersection, finish wide, and watch your right mirror the whole way. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #rightturn #buttonhookturn #trucking #semitruck #truckdriver #classacdl #cdlroadtest #cdlpractice #truckingschool #cdlblitz",
+      "dm": "dropping CDLBlitz here for you:\n\niPhone app (simulators + quizzes): https://apps.apple.com/app/id6843642267\nAndroid / browser: https://cdlblitz.com",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "cf04-snow-chains-5steps",
+      "title": "CF04 (42s) — How to Install Semi Snow Chains Right in 5 Steps (Winter CDL)",
+      "series": "CDLBlitz 3D",
+      "duration": "41.7s",
+      "size_mb": 15.6,
+      "filename": "CDLBlitz_CF04_SnowChains5Steps_1080p.mp4",
+      "video_url": "media/CDLBlitz_CF04_SnowChains5Steps_1080p.mp4",
+      "keyword": "CDL",
+      "caption": "loose snow chains rip a mud flap right off in half a mile.\n\ndrape the chain over the drive tire with hooks facing out and tuck both ends under. roll forward 3 feet onto the links, latch the inside hook first then the outside, and twist all four cam locks tight.\n\nstretch the rubber spider like a star, stay under 25 mph, and re-tighten after a quarter mile. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #snowchains #wintertrucking #trucking #truckdriver #semitruck #classacdl #cdlpretrip #cdltest #truckerlife #cdlblitz",
+      "dm": "here's the CDLBlitz prep app: pre-trip hotspots, backing sims, and full Class A quizzes in one spot. iPhone: https://apps.apple.com/app/id6843642267 and web/Android: https://cdlblitz.com",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "cf05-air-brake-spring-cutaway",
+      "title": "CF05 (43s) — Why Semi Air Brakes Lock Up When an Air Line Snaps at 70 MPH",
+      "series": "CDLBlitz 3D",
+      "duration": "42.5s",
+      "size_mb": 13.4,
+      "filename": "CDLBlitz_CF05_AirBrakeSpringCutaway_1080p.mp4",
+      "video_url": "media/CDLBlitz_CF05_AirBrakeSpringCutaway_1080p.mp4",
+      "keyword": "CDL",
+      "caption": "snap a semi air line at 70 mph and the truck locks its wheels solid instead of losing brakes.\n\na massive spring sits inside each chamber held back by 120 psi of air pressure. below 60 psi the cab warning fires. between 20 and 45 psi the spring wins and slams 3,000 pounds of force through the s-cam to clamp the shoes tight. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #airbrakes #springbrakes #cdltest #trucking #semitruck #truckdriver #classacdl #cdlprep #mechanics #cdlblitz",
+      "dm": "got the CDLBlitz air-brake pressure simulator and exam quizzes right here.\n\niOS: https://apps.apple.com/app/id6843642267\nweb/Android: https://cdlblitz.com",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "cf06-diesel-bunk-heater-3d",
+      "title": "CF06 (44s) — Engine Off, Cab 70°F: Semi Diesel Bunk Heater & CDL Pre-Trip Check",
+      "series": "CDLBlitz 3D",
+      "duration": "44.4s",
+      "size_mb": 14.5,
+      "filename": "CDLBlitz_CF06_DieselBunkHeater3D_720p.mp4",
+      "video_url": "media/CDLBlitz_CF06_DieselBunkHeater3D_720p.mp4",
+      "keyword": "CDL",
+      "caption": "idling a semi all night burns 10 gallons of diesel while a shoebox-sized bunk heater holds the cab at 70 degrees on half a gallon. the catch is carbon monoxide if that under-cab exhaust pipe cracks near a cabin intake. check the exhaust pipe for leaks on every pre-trip, confirm it vents clear of windows, and keep a working CO detector. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #pretripinspection #bunkheater #trucking #truckerlife #semitruck #truckdriver #classacdl #wintertrucking #cdlexam #cdlblitz",
+      "dm": "CDLBlitz has interactive pre-trip hotspots, backing simulators, and all 50-state CDL quizzes. grab it on iPhone (https://apps.apple.com/app/id6843642267) or browser/Android (https://cdlblitz.com)",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "cf07-jake-brake-cutaway",
+      "title": "CF07 (43s) — How a Jake Brake Stops an 80,000-lb Semi Down a Mountain",
+      "series": "CDLBlitz 3D",
+      "duration": "43.5s",
+      "size_mb": 13.0,
+      "filename": "CDLBlitz_CF07_JakeBrakeCutaway_1080p.mp4",
+      "video_url": "media/CDLBlitz_CF07_JakeBrakeCutaway_1080p.mp4",
+      "keyword": "CDL",
+      "caption": "flip the jake brake on and fuel cuts off so the diesel engine turns into a giant air compressor.\n\nas each piston climbs it squeezes pure air, then a hydraulic actuator snaps the exhaust valve open right at top dead center and dumps that pressure out the stack. CDL test rule: turn engine brakes off on slick or icy roads so your drive wheels never lock up. comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #jakebrake #enginebrake #trucking #semitruck #truckdriver #classacdl #cdltest #cdlpractice #diesel #cdlblitz",
+      "dm": "linked CDLBlitz right here so you can drill CDL sims and quizzes on your phone: iOS: https://apps.apple.com/app/id6843642267 | web: https://cdlblitz.com",
+      "added": "2026-12-11"
+    },
     {
       "id": "ep16b-closeup-4truck-turn",
       "title": "Ep. 16B (44s) — Which Truck Will Make It Through the Turn? (Close-Up 4-Setup Quiz, 3D)",
@@ -12,7 +103,7 @@
       "video_url": "media/CDLBlitz_Ep16B_CloseUp4TruckTurn_1080p.mp4",
       "keyword": "CDL",
       "caption": "which truck actually makes it through this tight right turn without taking out the fire hydrant or slamming the far curb?\n\nyou get 4 seconds to read all four mid-turn setups before we hit play. cutting right too early in A drags the trailer straight across the corner and launches the hydrant. staying too low in B looks close up front, until the back tires still clip the hydrant on the way past. pushing way too deep in D clears the corner apex, then runs out of road and smashes the far curb\n\nC is the only setup that clears both sides because the cab set up high and wide past the apex before hooking right. drop C gang below if you called it before zero, or comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #cdltest #cdlroadtest #truckturn #buttonhook #semitruck #trucking #truckdriver #truckerlife #classacdl #cdlpractice #truckingschool #cdlblitz",
-      "dm": "here's the link to our CDL prep app with simulators and quizzes: https://cdlblitz.com (CDLBlitz covers backing simulators, pre-trip inspection, and all US Class A practice quizzes)",
+      "dm": "here's the CDLBlitz CDL prep app with simulators and quizzes. iPhone: https://apps.apple.com/app/id6843642267 | web/Android: https://cdlblitz.com",
       "added": "2026-12-09"
     },
     {
@@ -25,7 +116,7 @@
       "video_url": "media/CDLBlitz_Ep16_4TruckCornerQuiz_1080p.mp4",
       "keyword": "CDL",
       "caption": "four 53-foot semis lining up for the exact same tight city right turn and only one clears without an automatic CDL road test fail\n\ndrop A, B, C, or D before the 4 second clock hits zero. turning early like a pickup in A drags the rear trailer tandems straight across the inner curb and wipes out the fire hydrant. swinging left over the double yellow in B creates an illegal jug handle, opening a curb gap where a silver car sneaks into the right blind spot and gets pinned. rolling way too deep in D clears the hydrant, then slams the front bumper straight into the far curb\n\nonly C nails the textbook FMCSA buttonhook turn. keep your trailer tail tight against the right curb so cars cant squeeze inside, pull deep into the cross street, and hook wide around the apex with clear daylight on both curbs. drop C gang below if you called it before zero, or comment CDL to get the link to our CDL prep app with simulators and quizzes\n\n#cdl #cdltest #cdlroadtest #buttonhook #jughandle #rightturn #semitruck #trucking #truckdriver #truckerlife #classacdl #cdlpractice #truckingschool #cdlblitz",
-      "dm": "here's the link to the CDLBlitz CDL prep app with simulators and quizzes: https://cdlblitz.com (practice backing, pre-trip walkaround, road-test turns, and all US CDL quizzes)",
+      "dm": "here's the CDLBlitz CDL prep app with simulators and quizzes. iPhone: https://apps.apple.com/app/id6843642267 | web/Android: https://cdlblitz.com",
       "added": "2026-12-09"
     },
     {
